@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kicia Hook - GG Config</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0a0a0a, #1a0033);
+            color: #00ff9d;
+            font-family: 'Press Start 2P', cursive;
+            text-align: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: 2.8em;
+            color: #ff00ff;
+            text-shadow: 0 0 20px #ff00ff;
+            margin: 0;
+        }
+        .subtitle {
+            color: #00ffff;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .config-card {
+            background: rgba(20, 20, 40, 0.95);
+            border: 3px solid #00ff9d;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px auto;
+            box-shadow: 0 0 30px rgba(0, 255, 157, 0.5);
+        }
+        .features {
+            text-align: left;
+            max-width: 600px;
+            margin: 30px auto;
+            line-height: 1.8;
+            font-size: 0.95em;
+        }
+        button {
+            background: #ff00ff;
+            color: white;
+            border: none;
+            padding: 18px 60px;
+            font-size: 1.4em;
+            font-family: 'Press Start 2P', cursive;
+            cursor: pointer;
+            margin: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 25px #ff00ff;
+            transition: all 0.3s;
+        }
+        button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 45px #ff00ff;
+        }
+        footer {
+            margin-top: 80px;
+            color: #666;
+            font-size: 0.85em;
+        }
+        .glow { text-shadow: 0 0 15px currentColor; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="glow">KICIA HOOK</h1>
+            <p class="subtitle">GG CONFIG</p>
+        </header>
+
+        <div class="config-card">
+            <h2 style="color:#ff00ff; margin-bottom:20px;">GG Config</h2>
+            <p><strong>Blatant Rage + Strong Anti-Aim</strong></p>
+
+            <div class="features">
+                <p>✔ Ragebot + SilentAim Full</p>
+                <p>✔ InFloor + Random Pitch AntiAim</p>
+                <p>✔ NoSpread + NoRecoil + RapidFire</p>
+                <p>✔ Bullet Tracers + Third Person</p>
+                <p>✔ Custom Chams & ESP</p>
+                <p>✔ FlyHack + Movement</p>
+            </div>
+
+            <button onclick="downloadGGConfig()">↓ GG CONFIG 다운로드</button>
+            
+            <p style="margin-top:30px; color:#00ffff;">
+                Kicia Hook 전용 • GG Config
+            </p>
+        </div>
+
+        <footer>
+            <p>※ Kicia Hook에서 사용하세요<br>
+            설정 → Load Config → GG Config.json 선택</p>
+        </footer>
+    </div>
+
+    <script>
+        function downloadGGConfig() {
+            const config = `{"Visuals/Effects/ColorCorrection/Saturation":50,"Esp/Enemy/HealthBar/Color1":{"alpha":1,"rgb":[0,1,0]},"Misc/Character/Noclip":false,"Visuals/World/Reflections":25,"Misc/Character/SlideBoost":false,"Visuals/Effects/Bloom/Size":24,"Misc/Character/WalkSpeed/Bind":{"mode":"Always"},"Esp/Extra/Size/Width":10,"Visuals/Asus/Color":{"alpha":1,"rgb":[0,0,0]},"Visuals/Effects/ColorCorrection":true,"Triggerbot/Advanced/MinDelay":40,"Esp/EnemyVisOverrides/Distance/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Legitbot/Main/SpeedScaleFOV":100,"Esp/Team/HealthBar/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Bounding Box Size":false,"Esp/TeamVisOverrides/Ammo/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Visuals/World/Brightness":14,"Note":false,"Esp/Team/ChamsOccluded":false,"settings/menu/keybind":{"key":["KeyCode","RightShift"],"mode":"Tap"},"Triggerbot/Main/Grace":0,"Triggerbot/Main/Enabled/Key":{"mode":"Always"},"Esp/TeamVisOverrides/Distance":false,"Visuals/World/Exposure":35,"Misc/Character/JumpPower":false,"Legitbot/FOV/Draw":false,"Esp/EnemyVisOverrides/KatanaStatus":false,"settings/menu/keybind_label":false,"Visuals/BT/Lifetime":0.87,"Esp/Team/Name/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Visuals/World/ColorShift/Bottom":{"alpha":0,"rgb":[0.9499998092651367,0,1]},"Esp/EnemyVisOverrides/WeaponText/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Misc/AutoLoadout/MeleeLabel":false,"Esp/Team/HealthBar/Color0":{"alpha":1,"rgb":[1,0,0]},"Visuals/ArmChams/Reflectance":0,"Tint Color":false,"Esp/Team/HealthBar/Color1":{"alpha":1,"rgb":[0,1,0]},"Esp/Main/BoxSize":"Static","Triggerbot/Targeting/VisCheck":false,"Esp/EnemyVisOverrides/HealthBar/Color1":{"alpha":1,"rgb":[0,1,0]},"GC Material":false,"Misc/AutoLoadout":true,"Visuals/BT/InitialCol":{"alpha":0,"rgb":[0.9200000762939453,0,1]},"Targeting Hitparts":false,"Visuals/Effects/ColorCorrection/TintColor":{"alpha":0,"rgb":[1,0,0.929999828338623]},"Esp/Enemy/Chams/OutlineColor":{"alpha":0.5,"rgb":[0,1,0.25]},"SilentAim/FOV/Ignore":false,"Esp/EnemyVisOverrides/Ammo/Color":{"alpha":1,"rgb":[1,1,1]},"Misc/Character/SlideBoost/Bind":{"mode":"Always"},"Esp/TeamVisOverrides/WeaponText/Color":{"alpha":1,"rgb":[1,1,1]},"AntiAim/AntiHS":false,"Esp/Team/Chams/OutlineColor":{"alpha":0.5,"rgb":[0.34999990463256838,1,0]},"SilentAim/Targeting/Hitparts":{"Head":true,"Body":false},"Misc/AutoLoadout/SecondaryLabel":false,"Esp/Enemy/KatanaStatus/Color":{"alpha":1,"rgb":[1,0,0]},"Esp/EnemyVisOverrides/WeaponText":false,"Legitbot/Main/Enabled/Key":{"key":["KeyCode","L"],"mode":"Always"},"Misc/Weapons/RecoilModifier/Value":0,"AutoReconnect":true,"Esp/TeamVisOverrides/Box":false,"AntiAim/InFloor":true,"Visuals/World/ColorShift/Top":{"alpha":0,"rgb":[1,0,0.7499995231628418]},"Tracer Texture":false,"Esp/Enemy/WeaponText/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"ARM Material":false,"Esp/Team/Name":true,"Misc/World/NoFireDamage":true,"Triggerbot/Advanced/RandomDelay":false,"Visuals/Effects/ColorCorrection/Preset":"Vibrant","Esp/Team/Box/Type":"Full","Visuals/Effects/SunRays/Spread":51,"SilentAim/Targeting/PreferredHitpart":"Head","Esp/TeamVisOverrides/Box/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Visuals/ArmChams/Enabled/Color":{"alpha":0.07589285714285714,"rgb":[0,1,0.06999993324279785]},"Esp/Extra/UseDisplayName":false,"Esp/Team/Name/Color":{"alpha":1,"rgb":[1,1,1]},"Esp/EnemyVisOverrides/Name/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Enemy/Ammo/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Extra/DrawDistance/Limit":1050,"AntiAim/Yaw/Angle":-4,"Esp/TeamVisOverrides/KatanaStatus":false,"Esp/Enemy/Enabled":true,"Movement/AutoStrafer/ViewAngle":false,"Visuals/ThirdPerson/Z":7.5,"Visuals/GunChams/Reflectance":0,"Disable3dRendering":false,"Visuals/ViewmodelOffset/X":1,"SilentAim/Main/Enabled/Key":{"mode":"Always"},"Legitbot/Main/AttackSpeed":5,"Visuals/World/AmbientColor":{"alpha":0,"rgb":[0.9200000762939453,0,1]},"Esp/Team/KatanaStatus/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/TeamVisOverrides/WeaponText":false,"Visuals/Effects/Bloom/Threshold":40,"Visuals/BT/HideGameImpacts":false,"Esp/Team/ChamsOccluded/OutlineColor":{"alpha":1,"rgb":[0.28999996185302737,1,0]},"Color Correction Preset":false,"AntiAim/YawBase":"Local","Triggerbot/Main/Delay":0,"Esp/Team/KatanaStatus/Color":{"alpha":1,"rgb":[1,0,0]},"Visuals/BulletTracers/FinalCol":{"alpha":0,"rgb":[0.7699999809265137,0,1]},"ARM FF Animation":false,"Esp/EnemyVisOverrides/HealthBar/Color0":{"alpha":1,"rgb":[1,0,0]},"Visuals/Effects/SunRays/Intensity":22,"Legitbot/Main/Enabled":false,"Esp/Enemy/Chams":false,"Movement/AutoSlideJump":false,"Visuals/BT/Length":5,"Esp/Enemy/ChamsOccluded/Color":{"alpha":1,"rgb":[0,1,0.09999990463256836]},"Visuals/ViewmodelOffset/Y":-0.5,"Misc/AutoLoadout/Melee2":"Fists","AntiAim/Enabled":true,"Misc/Character/FlyHack":false,"Visuals/BT/Size":1,"Visuals/Effects/ColorCorrection/Brightness":50,"Esp/Enemy/Distance":false,"Esp/Enemy/KatanaStatus":false,"Pitch":false,"Misc/Weapons/RecoilModifier":false,"Esp/TeamVisOverrides/HealthBar/Color0":{"alpha":1,"rgb":[1,0,0]},"Esp/Enemy/HealthBar":true,"Esp/Team/WeaponText/Color":{"alpha":1,"rgb":[1,1,1]},"Misc/World/RemoveKillers":true,"KeybindMenu":false,"SilentAim/FOV/Color":{"alpha":1,"rgb":[1,1,1]},"SilentAim/FOV/Dynamic":false,"Visuals/Effects/Bloom":true,"Visuals/BT/Texture":"Interstellar","SilentAim/Targeting/PreferHitpart":false,"Esp/EnemyVisOverrides/HealthBar/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Legitbot/Main/MaxLockTime":1,"Esp/Extra/DrawDistance":false,"Visuals/ThirdPerson":true,"Legitbot/Main/Speed":5,"Visuals/ThirdPerson/Y":1.5,"Misc/AutoLoadout/Primary2":"Bow","Visuals/Removables/FlashEffect":true,"Triggerbot/Main/Enabled":true,"Esp/Team/Ammo/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/EnemyVisOverrides/Distance":false,"Legitbot/FOV/Dynamic":false,"DebugMode":false,"Misc/Weapons/UnlockAll":true,"Misc/HitSounds/Selected":"Neverlose","Visuals/Effects/CameraMotionBlur":true,"Misc/Character/WalkSpeed":true,"SilentAim/Targeting/SelectionMethod":"Random","Esp/EnemyVisOverrides/Distance/Color":{"alpha":1,"rgb":[1,1,1]},"Misc/World/AntiFreeze":true,"Misc/DeviceSpoofer/Device":"VR","Legitbot/Main/ReactionTime":5,"Esp/Enemy/ChamsOccluded/OutlineColor":{"alpha":1,"rgb":[0.08000004291534424,1,0]},"Esp/EnemyVisOverrides/HealthBar":false,"AntiAim/Pitch":"Random2","Movement/AutoStrafer/Intensity":65,"Esp/TeamVisOverrides/Name/Color":{"alpha":1,"rgb":[0,1,0]},"Rage/FOV":360,"Esp/EnemyVisOverrides/Ammo/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Enemy/Name/Color":{"alpha":1,"rgb":[1,1,1]},"Misc/Weapons/InstantScope":true,"Esp/Enemy/ChamsOccluded":false,"Esp/EnemyVisOverrides/Box":false,"Visuals/World/Shadows":false,"AutoRunScript":true,"Visuals/BT/Enabled":true,"Visuals/Effects/ColorCorrection/Contrast":50,"SilentAim/Main/HitChance":100,"Esp/Extra/Size/Height":10,"Esp/TeamVisOverrides/Distance/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Misc/HitSounds/Volume":3,"Esp/Team/ChamsOccluded/Color":{"alpha":1,"rgb":[0,1,0.039999961853027347]},"SilentAim/FOV/Draw":false,"Legitbot/FOV/Color":{"alpha":1,"rgb":[0,0.800000011920929,1]},"Esp/TeamVisOverrides/Ammo/Color":{"alpha":1,"rgb":[1,1,1]},"Yaw":false,"Final Color":false,"Misc/DeviceSpoofer":false,"Esp/Enemy/Name/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Triggerbot/Targeting/Hitparts":{"RightArm":false,"Head":true,"Body":false,"LeftArm":false,"RightLeg":false,"LeftLeg":false},"Visuals/World/ColorShift":true,"Movement/AutoStrafer/Pattern":"Adaptive","settings/menu/accent_label":false,"Misc/AutoLoadout/PrimaryLabel":false,"Top Ambient/Sky Color":false,"Esp/Team/Enabled":false,"Visuals/ThirdPerson/HideCharacter":true,"settings/menu/font_label":false,"Misc/Character/SlideBoost/Value":5,"Esp/Team/Box/Color":{"alpha":1,"rgb":[1,1,1]},"Esp/Enemy/Box/Color":{"alpha":1,"rgb":[1,1,1]},"Visuals/Asus/ColorEnabled":true,"Esp/Team/WeaponText/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Direct Outdoor Ambient Color":false,"Movement/JumpBug/Bind":{"key":["KeyCode","X"],"mode":"Hold"},"Legitbot/FOV/Size":600,"Esp/Enemy/Ammo/Color":{"alpha":1,"rgb":[1,1,1]},"Visuals/Removables/FireVisual":true,"Visuals/Effects/Bloom/Intensity":50,"Visuals/World/ShadowSoftness":65,"settings/menu/accent":{"alpha":1,"rgb":[1,0,0.9900002479553223]},"Esp/TeamVisOverrides/HealthBar/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Team/Chams/Color":{"alpha":0.5,"rgb":[0,1,0.309999942779541]},"Visuals/BT/FaceCamera":false,"settings/menu/font_size":11,"Esp/Team/Box":true,"AntiAim/Roll":"Upside Down","Misc/Character/JumpPower/Value":100,"Visuals/World/Fog/Density":4,"Legitbot/Targeting/VisCheck":false,"Esp/Team/Distance":false,"Visuals/Asus/Transparency":25,"Fog Color":false,"Esp/TeamVisOverrides/HealthBar":false,"Esp/Enemy/Box/Type":"Corner","Misc/Character/FlyHack/Value":10000,"Misc/Character/JumpPower/Bind":{"mode":"Always"},"Esp/TeamVisOverrides/KatanaStatus/Color":{"alpha":1,"rgb":[1,0,0]},"Esp/EnemyVisOverrides/WeaponText/Color":{"alpha":1,"rgb":[1,1,1]},"Bottom Ambient/Ground Color":false,"Visuals/ThirdPerson/X":3,"Esp/Team/Chams":false,"Esp/Enemy/HealthBar/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Team/Box/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Misc/AutoQueue":true,"Esp/TeamVisOverrides/WeaponText/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Enemy/Distance/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"AntiAim/Yaw":"Forward","Esp/EnemyVisOverrides/KatanaStatus/Color":{"alpha":1,"rgb":[1,0,0]},"Esp/Team/WeaponText":true,"Initial Color":false,"Roll":false,"Auto Strafe Pattern":false,"Visuals/GunChams/Enabled/Color":{"alpha":1,"rgb":[0.7289002537727356,0,0.9850000143051148]},"Esp/Enemy/Distance/Color":{"alpha":1,"rgb":[1,1,1]},"Esp/Enemy/HealthBar/Color0":{"alpha":1,"rgb":[1,0,0]},"Esp/Team/Distance/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/TeamVisOverrides/Box/Color":{"alpha":1,"rgb":[0,1,0]},"Esp/TeamVisOverrides/Ammo":false,"Esp/Extra/HPBarThickness":2,"Visuals/ViewmodelOffset/Z":-1,"Visuals/GunChams/Enabled":true,"Visuals/GunChams/Material":"ForceField","GC FF Animation":false,"Esp/EnemyVisOverrides/Box/Color":{"alpha":1,"rgb":[0,1,0]},"Misc/Character/FlyHack/Bind":{"key":["KeyCode","X"],"mode":"Always"},"Esp/Enemy/Chams/Color":{"alpha":0.5,"rgb":[0,1,0.09999990463256836]},"Movement/EdgeJump":false,"Esp/TeamVisOverrides/Name":false,"Visuals/World/Fog/Distance":0,"Esp/Enemy/WeaponText":true,"Legitbot/Targeting/TeamCheck":true,"SilentAim/FOV/Size":600,"Esp/Team/Distance/Color":{"alpha":1,"rgb":[1,1,1]},"Visuals/Effects/DepthOfField":true,"Visuals/ArmChams/Material":"ForceField","Visuals/ThirdPerson/Key":{"mode":"Toggle"},"Esp/Enemy/Box/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/Enemy/WeaponText/Color":{"alpha":1,"rgb":[1,1,1]},"Esp/EnemyVisOverrides/KatanaStatus/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Visuals/ArmChams/Animation":"None","Esp/Enemy/Ammo":true,"Yaw Base":false,"Misc/Weapons/AntiKatana":true,"Esp/Main/Enabled":true,"Visuals/BT/ServerImpacts":true,"Esp/Enemy/Box":true,"Movement/AutoStrafer":false,"Visuals/BT/ShowImpacts":true,"Esp/Team/KatanaStatus":false,"Esp/Enemy/Name":true,"Esp/EnemyVisOverrides/Ammo":false,"Visuals/GunChams/Animation":"None","Direct Ambient Color":false,"Esp/Team/HealthBar":true,"Rage/Enabled":true,"Visuals/ViewmodelOffset/Enabled":true,"Misc/Character/Noclip/Bind":{"key":["KeyCode","N"],"mode":"Always"},"Legitbot/Targeting/Hitparts":{"RightArm":false,"Head":true,"Body":true,"LeftArm":false,"RightLeg":false,"LeftLeg":false},"settings/menu/font":"Ubuntu","Esp/TeamVisOverrides/KatanaStatus/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"SilentAim/Main/VisCheck":false,"Movement/EdgeJump/Bind":{"key":["KeyCode","V"],"mode":"Always"},"Triggerbot/Advanced/MaxDelay":120,"Esp/TeamVisOverrides/HealthBar/Color1":{"alpha":1,"rgb":[0,1,0]},"Visuals/Asus/Enabled":false,"SilentAim/Main/Enabled":true,"Esp/Enemy/KatanaStatus/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"settings/config/list":"RCR Rivals Blatant 6.1.json","Visuals/Effects/CameraMotionBlur/Intensity":100,"Misc/AutoLoadout/Secondary2":"Daggers","Misc/AutoQueue/Duel":"1v1","Visuals/BT/Speed":1,"Misc/Weapons/RapidFire":true,"Visuals/ArmChams/Enabled":true,"Movement/JumpBug":false,"Misc/Character/WalkSpeed/Value":30,"Esp/Extra/Size":false,"SilentLoad":true,"Visuals/World/Fog/Color":{"alpha":0,"rgb":[1,0,0.929999828338623]},"Misc/AutoLoadout/UtilityLabel":false,"Misc/AutoLoadout/Utility2":"Molotov","Misc/World/PreventOutOfBounds":true,"Esp/Team/Ammo":true,"Misc/HitSounds/Enabled":true,"Esp/EnemyVisOverrides/Name/Color":{"alpha":1,"rgb":[0,1,0]},"Esp/Team/Ammo/Color":{"alpha":1,"rgb":[1,1,1]},"Visuals/World/Fog/Enabled":true,"Misc/Weapons/AlwaysBackstab":true,"Esp/EnemyVisOverrides/Name":false,"Esp/TeamVisOverrides/Distance/Color":{"alpha":1,"rgb":[1,1,1]},"Visuals/Effects/SunRays":true,"Esp/TeamVisOverrides/Name/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Esp/EnemyVisOverrides/Box/OutlineColor":{"alpha":1,"rgb":[0,0,0]},"Misc/Weapons/AutomaticWeapon":true,"Misc/Weapons/NoSpread":true,"Visuals/World/OutdoorAmbientColor":{"alpha":0,"rgb":[0.8299999237060547,0,1]}}`;
+
+            const blob = new Blob([config], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'GG Config.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
